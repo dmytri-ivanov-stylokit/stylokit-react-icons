@@ -1,6 +1,6 @@
 # Stylokit Icons Free
 
-466 free Round Stroke React icons.
+518+ free Round Stroke React icons.
 
 ## Usage
 
