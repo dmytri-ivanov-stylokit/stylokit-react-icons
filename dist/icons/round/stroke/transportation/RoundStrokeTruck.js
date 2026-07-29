@@ -1,0 +1,4 @@
+import { jsx as _jsx } from "react/jsx-runtime";
+export function RoundStrokeTruck(props) {
+    return (_jsx("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: _jsx("path", { d: "M19 18C19 19.1046 18.1046 20 17 20C15.8954 20 15 19.1046 15 18M19 18C19 16.8954 18.1046 16 17 16C15.8954 16 15 16.8954 15 18M19 18H21.5M15 18H13M9 18C9 19.1046 8.10457 20 7 20C5.89543 20 5 19.1046 5 18M9 18C9 16.8954 8.10457 16 7 16C5.89543 16 5 16.8954 5 18M9 18H13M5 18C3.89543 18 3 17.1046 3 16V7.2C3 6.0799 3 5.51984 3.21799 5.09202C3.40973 4.71569 3.71569 4.40973 4.09202 4.21799C4.51984 4 5.0799 4 6.2 4H9.8C10.9201 4 11.4802 4 11.908 4.21799C12.2843 4.40973 12.5903 4.71569 12.782 5.09202C13 5.51984 13 6.0799 13 7.2V18M21 18V12L18 8H13M21 12H13", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }) }));
+}

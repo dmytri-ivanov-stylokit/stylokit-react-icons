@@ -1,0 +1,4 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export function RoundStrokeCircleZero(props) {
+    return (_jsxs("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: [_jsx("path", { d: "M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }), _jsx("path", { d: "M15 12C15 13 14.8452 13.6138 14.5714 14.2222C14.0562 15.3674 13.0909 16 12 16C10.9091 16 9.95489 15.2942 9.42857 14.2222C9.11651 13.5866 9 13 9 12C9 11 9.11651 10.4134 9.42857 9.77778C9.95489 8.70579 10.9091 8 12 8C13.0909 8 14.0451 8.70579 14.5714 9.77778C14.8835 10.4134 15 11 15 12Z", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" })] }));
+}

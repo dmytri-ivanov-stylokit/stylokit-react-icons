@@ -1,0 +1,4 @@
+import { jsx as _jsx } from "react/jsx-runtime";
+export function RoundStrokePlayPause(props) {
+    return (_jsx("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: _jsx("path", { d: "M15 5.00004V19M21 5.00004V19M3 6.70396V17.2961C3 18.1443 3 18.5683 3.16772 18.7647C3.31324 18.9351 3.53154 19.0255 3.75492 19.0079C4.01237 18.9877 4.31223 18.6878 4.91196 18.0881L10.208 12.792C10.4852 12.5148 10.6239 12.3762 10.6758 12.2164C10.7215 12.0758 10.7215 11.9243 10.6758 11.7837C10.6239 11.6239 10.4852 11.4853 10.208 11.2081L4.91196 5.912C4.31223 5.31228 4.01237 5.01241 3.75492 4.99215C3.53154 4.97457 3.31324 5.06499 3.16772 5.23538C3 5.43175 3 5.85582 3 6.70396Z", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }) }));
+}

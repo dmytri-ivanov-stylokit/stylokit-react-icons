@@ -1,0 +1,4 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export function RoundStrokeYoutubeLogo(props) {
+    return (_jsxs("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: [_jsx("path", { d: "M3 11.4C3 9.15979 3 8.03968 3.43597 7.18404C3.81947 6.43139 4.43139 5.81947 5.18404 5.43597C6.03968 5 7.15979 5 9.4 5H14.6C16.8402 5 17.9603 5 18.816 5.43597C19.5686 5.81947 20.1805 6.43139 20.564 7.18404C21 8.03968 21 9.15979 21 11.4V12.6C21 14.8402 21 15.9603 20.564 16.816C20.1805 17.5686 19.5686 18.1805 18.816 18.564C17.9603 19 16.8402 19 14.6 19H9.4C7.15979 19 6.03968 19 5.18404 18.564C4.43139 18.1805 3.81947 17.5686 3.43597 16.816C3 15.9603 3 14.8402 3 12.6V11.4Z", stroke: "currentColor", strokeWidth: "2", strokeLinejoin: "round" }), _jsx("path", { d: "M9.99861 8.99991L14.9986 11.9999L9.99861 14.9999V8.99991Z", stroke: "currentColor", strokeWidth: "2", strokeLinejoin: "round" })] }));
+}
