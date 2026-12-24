@@ -2,6 +2,18 @@
   "name": "@stylokit/icons-free",
   "version": "1.0.7",
   "description": "Free React icon library by Stylokit",
+  "homepage": "https://icons.stylokit.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmytri-ivanov-stylokit/stylokit-react-icons.git"
+  },
+  "keywords": [
+    "react",
+    "icons",
+    "svg-icons",
+    "typescript",
+    "stylokit"
+  ],
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
