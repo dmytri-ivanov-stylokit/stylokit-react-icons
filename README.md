@@ -4,6 +4,8 @@
 
 ## Usage
 
+Install with npm: `npm install @stylokit/icons-free`
+
 Install from the extracted folder: `npm install ./stylokit-icons-free-1.0.7`
 
 ```tsx
@@ -14,10 +16,12 @@ export function App() {
 }
 ```
 
-## Install from GitHub
+## GitHub installation
 
-```sh
-npm install github:dmytri-ivanov-stylokit/stylokit-react-icons
-```
+`npm install github:dmytri-ivanov-stylokit/stylokit-react-icons`
 
-519 Round Stroke components for React 18+. Existing names such as `RoundStrokeGear` remain supported. Use `size` and CSS `color` with the short names. See the [library](https://icons.stylokit.com/icons?access=free), [documentation](https://icons.stylokit.com/docs/react) and [paid plans](https://icons.stylokit.com/pricing).
+[Browse Free icons](https://icons.stylokit.com/icons?access=free) · [React docs](https://icons.stylokit.com/docs/react) · [Compare plans](https://icons.stylokit.com/pricing)
+
+## License
+
+Personal and commercial products and templates are allowed. No standalone icon resale. See [LICENSE](./LICENSE).
